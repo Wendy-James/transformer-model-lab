@@ -1,0 +1,16 @@
+[project]
+name = "transformer-model-lab"
+version = "0.1.0"
+description = "A lightweight Transformer model lab for attention, pooling, text classification, and explainable model notes."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Wendy-James" }]
+dependencies = []
+
+[project.scripts]
+transformer-lab = "transformer_model_lab.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
